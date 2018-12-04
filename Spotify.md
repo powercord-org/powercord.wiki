@@ -9,7 +9,7 @@ Luckily, setting up the custom authorization flow is simple:
 1. Visit https://aethcord.aetheryx.xyz/
 2. Authorize both Discord and Spotify
 3. Copy the token given to you at the end of the instructions
-4. Paste it into your Aethcord `config.json`, as the value for the `spotifyToken` key. The end result should look like [this](https://discord.coffee/899cd7.png).
+4. Paste it into your Aethcord `config.json`, as the value for the `spotifyToken` key. The end result should look like [this](https://discord.coffee/67b3a3.png).
 5. Restart your Discord client (`Ctrl`+`r`).
 
 # Usage
