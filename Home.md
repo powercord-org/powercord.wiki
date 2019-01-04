@@ -1,1 +1,1 @@
-Welcome to the wiki for Powercord!
+Welcome to the wiki for Powercord! See the sidebar.
