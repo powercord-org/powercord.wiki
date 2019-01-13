@@ -7,9 +7,9 @@ And for that reason, by default, the Songs and Albums submenu items **will not b
 
 Luckily, setting up the custom authorization flow is simple:  
 1. Visit https://powercord.aetheryx.xyz/
-2. Authorize both Discord and Spotify
-3. Copy the token given to you at the end of the instructions
-4. Paste it into your Powercord `config.json`, as the value for the `spotifyToken` key. The end result should look like [this](https://discord.coffee/67b3a3.png).
+2. Log in with Discord in the upper right hand corner
+3. Go to `My Account` in the upper right hand corner and authenticate with Spotify
+4. With Powercord enabled, go into settings -> Powercord general settings -> `Link it now` (that will get your Spotify token for you)
 5. Restart your Discord client (`Ctrl`+`r`).
 
 # Usage
