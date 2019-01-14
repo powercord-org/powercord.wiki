@@ -6,7 +6,7 @@ By default, the modal will use Spotify access tokens provided by Discord, but un
 And for that reason, by default, the Songs and Albums submenu items **will not be able to work** until you set up the custom authorization flow. You also won't be able to see privated playlists under the Playlists submenu item.  
 
 Luckily, setting up the custom authorization flow is simple:  
-1. Visit https://powercord.aetheryx.xyz/
+1. Visit https://powercord.xyz/
 2. Log in with Discord in the upper right hand corner
 3. Go to `My Account` in the upper right hand corner and authenticate with Spotify
 4. With Powercord enabled, go into User Settings -> Powercord general settings -> `Link it now` (that will get your Spotify token for you)
