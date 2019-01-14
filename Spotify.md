@@ -9,7 +9,7 @@ Luckily, setting up the custom authorization flow is simple:
 1. Visit https://powercord.aetheryx.xyz/
 2. Log in with Discord in the upper right hand corner
 3. Go to `My Account` in the upper right hand corner and authenticate with Spotify
-4. With Powercord enabled, go into settings -> Powercord general settings -> `Link it now` (that will get your Spotify token for you)
+4. With Powercord enabled, go into User Settings -> Powercord general settings -> `Link it now` (that will get your Spotify token for you)
 5. Restart your Discord client (`Ctrl`+`r`).
 
 # Usage
