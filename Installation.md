@@ -4,7 +4,7 @@
   2. Discord Canary
 
 # Installation steps
-  1. `git clone https://github.com/aetheryx/powercord`
+  1. `git clone https://github.com/powercord-org/powercord`
   2. `cd powercord`
   3. `npm i`
   4. `npm run inject` <sup>(Side note: if you're on Linux, you need root perms for this command)</sup>
