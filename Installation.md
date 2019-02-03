@@ -1,6 +1,6 @@
 # Requirements
   1. `npm`
-  2. `node` (v7.4.0 or higher)
+  2. `node` (v10.0.0 or higher)
   2. Discord Canary
 
 # Installation steps
