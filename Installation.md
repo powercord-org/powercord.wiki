@@ -15,4 +15,5 @@
   6. Start Discord back up and Powercord should be injected!
 
 # Installation Video
+This video has been recorded on Windows, but the installation process is the same on all platforms
 ![video](https://cdn.discordapp.com/attachments/547839020462506014/574649391286190116/output.gif)
