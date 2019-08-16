@@ -14,6 +14,13 @@
   5. Completely kill your Discord Client (right click system tray icon -> Quit DiscordCanary)
   6. Start Discord back up and Powercord should be injected!
 
+# Unistallation steps
+  1. `npm run unplug` <sup>(Side note: if you're on Linux, you need root perms for this command)</sup>
+  2. Completely kill your Discord Client (right click system tray icon -> Quit DiscordCanary)
+  3. Start Discord back up and Powercord should no longer be here
+
+Make sure to do this **before deleting Powercord files**, else you'll end up with a corrupted Discord installation!
+
 # Installation Video
 This video has been recorded on Windows, but the installation process is the same on all platforms
 ![video](https://cdn.discordapp.com/attachments/547839020462506014/574649391286190116/output.gif)
