@@ -1,26 +1,32 @@
-# Requirements
+# Prerequisites
   1. `git` - https://git-scm.com/downloads
   2. `node` and `npm` (v10.0.0 or higher) - https://nodejs.org
-  3. Discord Canary (No Stable or PTB support)
+  3. Discord Canary (support for Stable and PTB release channels are no longer offered!)
      - Windows: https://discordapp.com/api/download/canary?platform=win
      - Linux: https://discordapp.com/api/download/canary?platform=linux
-     - MacOS: https://discordapp.com/api/download/canary?platform=osx
+     - macOS: https://discordapp.com/api/download/canary?platform=osx
 
-# Installation steps
-  1. `git clone https://github.com/powercord-org/powercord`
-  2. `cd powercord`
-  3. `npm i`
-  4. `npm run plug` <sup>(Side note: if you're on Linux, you need root perms for this command)</sup>
-  5. Completely kill your Discord Client (right click system tray icon -> Quit DiscordCanary)
-  6. Start Discord back up and Powercord should be injected!
+# Installation
+Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps.
 
-# Unistallation steps
-  1. `npm run unplug` <sup>(Side note: if you're on Linux, you need root perms for this command)</sup>
-  2. Completely kill your Discord Client (right click system tray icon -> Quit DiscordCanary)
-  3. Start Discord back up and Powercord should no longer be here
+  1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux/macOS). <sup>(Do **NOT** Run as an Administrator)</sup>
+  2. In chronological order, type each of these commands using the command prompt / terminal opened in Step 1:
+     1. `git clone https://github.com/powercord-org/powercord`
+     2. `cd powercord`
+     3. `npm i`
+     4. `npm run plug` <sup>(Side note: if you're on Linux, you need root perms for this command!)</sup>
+3. Completely kill your Discord Client (right-click Discord in the [System Tray](https://www.techopedia.com/definition/3439/system-tray-) -> “Quit DiscordCanary”)
+4. Start Discord back up and Powercord should be injected!
 
-Make sure to do this **before deleting Powercord files**, else you'll end up with a corrupted Discord installation!
+# Uninstallation
+  1. Open a command prompt / terminal of your choice.
+  2. Type `npm run unplug`. <sup>(Side note: if you're on Linux, you need root perms for this command!)</sup>
+  3. Completely kill your Discord Client (right-click Discord in the [System Tray](https://www.techopedia.com/definition/3439/system-tray-systray) -> “Quit DiscordCanary”)
+  4. Start Discord back up and Powercord should no longer be injected.
 
-# Installation Video
-This video has been recorded on Windows, but the installation process is the same on all platforms
+**IMPORTANT**: Make sure to do this **BEFORE** deleting Powercord files, else you'll end up with a corrupted Discord installation!
+
+# Walkthrough
+This video was recorded on Windows, but the installation process is similar, if not the same, on all platforms.
+
 ![video](https://cdn.discordapp.com/attachments/547839020462506014/574649391286190116/output.gif)
