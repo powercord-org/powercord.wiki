@@ -60,6 +60,7 @@ As part of the agreement, we worked on features designed for listing websites de
 
 ```http
 GET /plugins/listing?page=<page>
+
 [
 	{
 		"_id": "ObjectId",
@@ -79,6 +80,7 @@ GET /plugins/listing?page=<page>
 
 ```http
 GET /themes/listing?page=<page>
+
 [
 	{
 		"_id": "ObjectId",
@@ -157,6 +159,7 @@ To identify a Powercord-decorated RPC server, you can call `http://127.0.0.1:por
 
 ```http
 GET http://127.0.0.1:port/powercord
+
 {
   "code": 69,
   "powercord": {
