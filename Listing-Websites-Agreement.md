@@ -60,7 +60,8 @@ As part of the agreement, we worked on features designed for listing websites de
 
 ```http
 GET /plugins/listing?page=<page>
-
+```
+```json
 [
 	{
 		"_id": "ObjectId",
@@ -80,7 +81,8 @@ GET /plugins/listing?page=<page>
 
 ```http
 GET /themes/listing?page=<page>
-
+```
+```json
 [
 	{
 		"_id": "ObjectId",
