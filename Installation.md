@@ -7,7 +7,7 @@
      - macOS: https://discordapp.com/api/download/canary?platform=osx
 
 # Installation
-Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps.
+Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps. It is required, if you are on Linux, to have Discord Canary running while installing Powercord.
 
   1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux/macOS). <sup>(Do **NOT** Run as an Administrator)</sup>
   2. In chronological order, type each of these commands using the command prompt / terminal opened in Step 1:
