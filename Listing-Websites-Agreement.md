@@ -149,13 +149,13 @@ Here is a list of available methods:
 
 #### Without library
 
-You can find documentation about connecting to the RPC server on the [Discord Developer Portal](https://discordapp.com/developers/docs/topics/rpc#connecting). The only things that differ are:
+You can find documentation about connecting to the RPC server on the [Discord Developer Portal](https://discord.dev/topics/rpc#connecting). The only things that differ are:
 
 - The Client ID will always be "powercord"
 - You don't need to authenticate
 - You won't have access to any of Discord's RPC features. Only Powercord commands will work.
 
-Instructions on how to send commands can also be found on the [Developer Portal](https://discordapp.com/developers/docs/topics/rpc#payloads).
+Instructions on how to send commands can also be found on the [Developer Portal](https://discord.dev/topics/rpc#payloads).
 
 To identify a Powercord-decorated RPC server, you can call `http://127.0.0.1:port/powercord`. This will return a 401 if not decorated, or a 200 if handled by Powercord. You'll also notice the `code` attribute is overridden. It'll always be 69 when handled by Powercord.
 
