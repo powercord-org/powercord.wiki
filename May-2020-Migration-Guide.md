@@ -114,18 +114,22 @@ class Weeb extends Plugin {
 // Before
 class Weeb extends Plugin {
   startPlugin () {
-
+    this.registerRoute('/yeet', Yeet, true)
   }
 }
 
 // After
 class Weeb extends Plugin {
   startPlugin () {
-
+    powercord.api.router.registerRoute({
+      path: '/yeet',
+      render: Yeet,
+      noSidebar: true
+    })
   }
 
   pluginWillUnload () {
-
+    powercord.api.router.unregisterRoute('/yeet')
   }
 }
 ```
