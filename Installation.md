@@ -1,12 +1,14 @@
-# Prerequisites
+# Installing Powercord
+## Prerequisites
   1. `git` - https://git-scm.com/downloads
   2. `node` and `npm` (v10.0.0 or higher) - https://nodejs.org
-  3. Discord Canary (support for Stable and PTB release channels are no longer offered!)
-     - Windows: https://discordapp.com/api/download/canary?platform=win
-     - Linux: https://discordapp.com/api/download/canary?platform=linux
-     - macOS: https://discordapp.com/api/download/canary?platform=osx
+  3. Discord Canary (Powercord will only work with Canary!)
+     - Windows: https://discord.com/api/download/canary?platform=win
+     - Linux (deb): https://discord.com/api/download/canary?platform=linux
+     - Linux (tar.gz): https://discord.com/api/download/canary?platform=linux&format=tar.gz
+     - macOS: https://discord.com/api/download/canary?platform=osx
 
-# Installation
+## Installation
 Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps. It is required, if you are on Linux, to have Discord Canary running while installing Powercord.
 
   1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux/macOS). <sup>(Do **NOT** Run as an Administrator)</sup>
@@ -18,7 +20,7 @@ Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘
 3. Completely kill your Discord Client (right-click Discord in the [System Tray](https://www.techopedia.com/definition/3439/system-tray-) -> “Quit DiscordCanary”)
 4. Start Discord back up and Powercord should be injected!
 
-# Uninstallation
+## Uninstallation
   1. Open a command prompt / terminal of your choice.
   2. Type `npm run unplug`. <sup>(Side note: if you're on Linux, you need root perms for this command!)</sup>
   3. Completely kill your Discord Client (right-click Discord in the [System Tray](https://www.techopedia.com/definition/3439/system-tray-systray) -> “Quit DiscordCanary”)
@@ -26,7 +28,7 @@ Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘
 
 **IMPORTANT**: Make sure to do this **BEFORE** deleting Powercord files, else you'll end up with a corrupted Discord installation!
 
-# Walkthrough
+## Walkthrough
 This video was recorded on Windows, but the installation process is similar, if not the same, on all platforms.
 
 ![video](https://cdn.discordapp.com/attachments/547839020462506014/574649391286190116/output.gif)
