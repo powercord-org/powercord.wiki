@@ -11,12 +11,12 @@
 ## Installation
 Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps. It is required, if you are on Linux, to have Discord Canary running while installing Powercord.
 
-  1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux/macOS). <sup>(Do **NOT** Run as an Administrator)</sup>
+  1. Open a command prompt / terminal of your choice (e.g. `CMD` if you’re on Windows, or `Terminal` if you’re using Linux/macOS). Do **not** open your terminal as an administrator! Powercord will fail injecting if you do so.
   2. In chronological order, type each of these commands using the command prompt / terminal opened in Step 1:
      1. `git clone https://github.com/powercord-org/powercord`
      2. `cd powercord`
      3. `npm i`
-     4. `npm run plug` <sup>(Side note: if you're on Linux, you need root perms for this command!)</sup>
+     4. `npm run plug` - Linux users: you'll need to run this command with `sudo`.
 3. Completely kill your Discord Client (right-click Discord in the [System Tray](https://www.techopedia.com/definition/3439/system-tray-) -> “Quit DiscordCanary”)
 4. Start Discord back up and Powercord should be injected!
 
