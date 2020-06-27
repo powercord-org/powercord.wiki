@@ -8,6 +8,8 @@
      - Linux (tar.gz): https://discord.com/api/download/canary?platform=linux&format=tar.gz
      - macOS: https://discord.com/api/download/canary?platform=osx
 
+You cannot have both Powercord and another client mod at the same time injected in Discord Canary. If you have one installed, you must first uninstall it from your Discord Canary installation and then you'll be able to install Powercord.
+
 ## Installation
 Please ensure that you’ve installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’ before proceeding through these steps. It is required, if you are on Linux, to have Discord Canary running while installing Powercord.
 
