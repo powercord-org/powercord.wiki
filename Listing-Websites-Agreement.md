@@ -14,7 +14,7 @@ Product developers still own the software, and they have the right to not let ot
 
 ### Do not list products that don't comply with our guidelines
 
-We created our guidelines to ensure Powercord's ecosystem says as awesome as possible, and we expect listing websites to enforce this. You can read the Guidelines [here](https://github.com/powercord-community/guidelines).
+We created our guidelines to ensure Powercord's ecosystem says as awesome as possible, and we expect listing websites to enforce this. You can read the Guidelines [here](https://powercord.dev/guidelines).
 
 ### Do not alter original product data
 
