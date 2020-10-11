@@ -30,9 +30,9 @@ tools are listed [here](https://github.com/powercord-org/powercord-backend/blob/
 It can happen from time to time that Discord releases updates resetting our injection scripts leading to Powercord no
 longer being injected. If this occurs, you'll need to reinject Powercord manually, simply by following those steps:
 
- 1. Open a terminal and go to where you cloned Powercord during installation
- 2. Ensure Powercord is up to date by running `git pull`
- 3. Run `npm run plug`
+ 1. Open a terminal and go to where you cloned Powercord during installation<br>
+ 2. Ensure Powercord is up to date by running `git pull`<br>
+ 3. Run `npm run plug`<br>
  4. **Completely** restart your Discord client
 
 ## Why are there no control buttons on the Spotify module?
@@ -53,8 +53,8 @@ listening to in your status, if you don't want to).
 In almost all cases, installation failures comes from missing a step or not taking into account everything listed on
 the [installation guide](/installation). Most common mistakes are:
 
- 1. Opening the terminal as administrator (Don't do that!)
- 2. Not installing the required tools (git, node, Discord Canary)
- 3. Not completely restarting Discord. Discord's close icon on the UI is not closing Discord completely
- 4. Not using Discord Canary. Powercord is not available for other release branches
+ 1. Opening the terminal as administrator (Don't do that!)<br>
+ 2. Not installing the required tools (git, node, Discord Canary)<br>
+ 3. Not completely restarting Discord. Discord's close icon on the UI is not closing Discord completely<br>
+ 4. Not using Discord Canary. Powercord is not available for other release branches<br>
  5. Having an outdated node version (`node -v` to check)
