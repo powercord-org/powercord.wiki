@@ -19,14 +19,14 @@ Here we will assume that you have correctly installed ‘Git’ and ‘Node’ a
       2. `cd powercord`
       3. `npm i`
       4. `npm run plug` (Linux users: you’ll need to run this command with `sudo`)
-  3. Completely “kill” your Discord Client (right-click in the [[System Tray]](https://www.techopedia.com/definition/3439) -> “Quit DiscordCanary”).
+  3. Completely “kill” your Discord Client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit DiscordCanary”).
   4. Start Discord back up and Powercord should be injected!
 
 ## Uninstallation
   1. Open a command prompt / terminal of your choice.
   2. Navigate to your existing Powercord installation (e.g. `cd powercord`).
   3. Type `npm run unplug` (Linux users: you’ll need to run this command with `sudo`)
-  4. Completely “kill” your Discord Client (right-click in the [[System Tray]](https://www.techopedia.com/definition/3439) -> “Quit DiscordCanary”).
+  4. Completely “kill” your Discord Client (right-click in the [System Tray](https://www.techopedia.com/definition/3439) -> “Quit DiscordCanary”).
   5. Start Discord back up and Powercord should no longer be injected.
 
 > **IMPORTANT**: Make sure to do this **BEFORE** deleting Powercord's files, or else you’ll risk ending up with a corrupted Discord installation!
