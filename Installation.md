@@ -1,7 +1,7 @@
 # Installing Powercord
 ## Prerequisites
-  1. `git` - https://git-scm.com/downloads
-  2. `node` and `npm` (v10.0.0 or later) - https://nodejs.org
+  1. `git` – https://git-scm.com/downloads
+  2. `node` and `npm` (v10.0.0 or later; **LTS is recommended**\*) – https://nodejs.org
   3. `Discord Canary` (Powercord will only work with Canary!)
      - macOS: https://discord.com/api/download/canary?platform=osx
      - Windows: https://discord.com/api/download/canary?platform=win
@@ -9,6 +9,8 @@
      - Linux (tar.gz): https://discord.com/api/download/canary?platform=linux&format=tar.gz
 
 > **Note**: You cannot have both Powercord and another client mod injected at the same time. If you have one installed, you must first uninstall it from your Discord Canary installation before proceeding to installation.
+
+*Node.js 15 is currently unsupported. Consider downloading the latest LTS (“long-term support”) to avoid unexpected issues.
 
 ## Installation
 Here we will assume that you have correctly installed ‘Git’ and ‘Node’ and are using ‘Discord Canary’. It is also worth mentioning that if you are on Linux, we highly recommend that you leave Discord Canary running while going through Steps 1 and 2.
@@ -32,6 +34,6 @@ Here we will assume that you have correctly installed ‘Git’ and ‘Node’ a
 > **IMPORTANT**: Make sure to do this **BEFORE** deleting Powercord's files, or else you’ll risk ending up with a corrupted Discord installation!
 
 ## Walkthrough
-The following preview was captured on a Windows device. However, the installation process remains similar, if not the same, on all other platforms.
+The following preview shows how to install Powercord on a Windows device. However, the installation process remains similar, if not the same on other platforms.
 
 ![video](https://cdn.discordapp.com/attachments/437423765006057472/777802088700706826/walkthrough.gif)
