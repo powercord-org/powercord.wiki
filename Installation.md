@@ -1,7 +1,7 @@
 # Installing Powercord
 ## Prerequisites
   1. `git` – https://git-scm.com/downloads
-  2. `node` and `npm` (v10.0.0 or later; **LTS is recommended**\*) – https://nodejs.org
+  2. `node` and `npm` (v10.0.0 or later; **LTS is recommended***) – https://nodejs.org
   3. `Discord Canary` (Powercord will only work with Canary!)
      - macOS: https://discord.com/api/download/canary?platform=osx
      - Windows: https://discord.com/api/download/canary?platform=win
