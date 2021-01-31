@@ -16,7 +16,7 @@ Powercord users can't be banned for indirect ToS violations (e.g. selfbotting).
 ## How can I install plugins and/or themes on this?
 In the future, Powercord will have a built-in store in which you'll be able to find and install plugins and themes with
 a simple button. However we're not here yet so you'll have to refer to the instructions on our
-[Discord server](https://discord.gg/nFRHhDk), pinned in #plugins and #themes channels.
+[Discord server](https://discord.gg/gs4ZMbBfCh), pinned in #plugins and #themes channels.
 
 ## Can I install Powercord if I already have BetterDiscord?
 No. You'll first need to uninstall BetterDiscord from your Discord Canary installation, and then install Powercord.
@@ -51,7 +51,7 @@ listening to in your status, if you don't want to).
 
 ## Powercord failed to inject, what did I do wrong?
 In almost all cases, installation failures comes from missing a step or not taking into account everything listed on
-the [installation guide](/installation). Most common mistakes are:
+the [installation guide](https://powercord.dev/installation). Most common mistakes are:
 
  1. Opening the terminal as administrator (Don't do that!)<br>
  2. Not installing the required tools (git, node, Discord Canary)<br>
