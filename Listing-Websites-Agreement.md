@@ -30,7 +30,7 @@ You can find official assets [here](https://powercord.dev/branding). Please keep
 
 ### I'm a product developer and a website doesn't follow this agreement
 
-Try talking to the website owner(s). If things don't work out, talk to someone from the Powercord staff in our [Discord server](https://discord.gg/5eSH46g). We'll attempt to contact the website owner(s) and do what we can to protect your work.
+Try talking to the website owner(s). If things don't work out, talk to someone from the Powercord staff in our [Discord server](https://discord.gg/gs4ZMbBfCh). We'll attempt to contact the website owner(s) and do what we can to protect your work.
 
 ### I'm a listing website and I don't follow this agreement
 
@@ -103,7 +103,7 @@ GET /themes/listing?page=<page>
 
 ### RPC
 
-To make things easier for developers, we made a small PowercordRPC JavaScript library, available [here](https://gist.github.com/Bowser65/5756e490860aa122f5ad13f5cf19fd7d) under license MIT. The code is documented so you should be able to figure it out. **Note**: the library uses modern JS syntax, so you might have to reprocess it to get it working on older browsers.
+To make things easier for developers, we made a small PowercordRPC JavaScript library, available [here](https://gist.github.com/cyyynthia/5756e490860aa122f5ad13f5cf19fd7d) under license MIT. The code is documented so you should be able to figure it out. **Note**: the library uses modern JS syntax, so you might have to reprocess it to get it working on older browsers.
 
 #### Library documentation
 
