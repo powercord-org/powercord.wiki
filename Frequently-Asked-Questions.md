@@ -19,12 +19,22 @@ a simple button. However we're not here yet so you'll have to refer to the instr
 [Discord server](https://discord.gg/gs4ZMbBfCh), pinned in #plugins and #themes channels.
 
 ## Can I install Powercord if I already have BetterDiscord?
-No. You'll first need to uninstall BetterDiscord from your Discord Canary installation, and then install Powercord.
+You can't have both Powercord and BetterDiscord installed on your Discord Canary installation. You'll first need to uninstall BetterDiscord from your Discord Canary installation, and then install Powercord. It's fine if you have Powercord on Discord Canary, and BetterDiscord on Discord Stable (or PTB) though.
 
 ## Can I use BetterDiscord plugins and themes on this?
 Not directly. Powercord plugin and themes format differs a lot and they cannot be used as-is. Powercord community
 members crafted a variety of tools aimed to make your transition from BD to Powercord as smooth as possible. Those
-tools are listed [here](https://github.com/powercord-org/powercord-backend/blob/my-awesome-branch/docs/0-using_powercord/useful_resources.md).
+tools are listed [here](https://powercord.dev/link/useful-resources).
+
+## Powercord failed to inject, what did I do wrong?
+In almost all cases, installation failures comes from missing a step or not taking into account everything listed on
+the [installation guide](https://powercord.dev/installation). Most common mistakes are:
+
+ 1. Opening the terminal as administrator (Don't do that!)<br>
+ 2. Not installing the required tools (git, node, Discord Canary)<br>
+ 3. Not completely restarting Discord. Discord's close icon on the UI is not closing Discord completely<br>
+ 4. Not using Discord Canary. Powercord is not available for other release branches<br>
+ 5. Having an outdated node version (`node -v` to check)
 
 ## Powercord randomly disappeared, is it normal?
 It can happen from time to time that Discord releases updates resetting our injection scripts leading to Powercord no
@@ -48,13 +58,3 @@ If this still did not fix it, make sure you're not in a private session as we've
 causes your Premium subscription status to not be properly sent to us. Also make sure you do have your Spotify account
 linked to your Discord account (You can tell Discord to not show it on your profile and not show the song you're
 listening to in your status, if you don't want to).
-
-## Powercord failed to inject, what did I do wrong?
-In almost all cases, installation failures comes from missing a step or not taking into account everything listed on
-the [installation guide](https://powercord.dev/installation). Most common mistakes are:
-
- 1. Opening the terminal as administrator (Don't do that!)<br>
- 2. Not installing the required tools (git, node, Discord Canary)<br>
- 3. Not completely restarting Discord. Discord's close icon on the UI is not closing Discord completely<br>
- 4. Not using Discord Canary. Powercord is not available for other release branches<br>
- 5. Having an outdated node version (`node -v` to check)
